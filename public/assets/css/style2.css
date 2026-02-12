@@ -1,0 +1,419 @@
+.title-3 {
+    font-size: 32px;
+    line-height: 42px;
+    color: #002E33;
+    font-weight: 400;
+}
+
+.title-2 {
+    display: flex;
+    align-items: center;
+    font-size: 28px;
+    color: #1A3660;
+    font-weight: 600;
+}
+
+.title-2 img {
+    margin-right: 5px;
+}
+
+.expertise-section {
+    padding: 80px 0;
+}
+
+
+.title-wrapper h1.after-none::after {
+    display: none;
+}
+
+.portfoilo-select-wrapper{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+.people-card{
+    max-width: 290px;
+    width: 100%;
+    margin-top: 50px;
+}
+.people-card h4{
+    font-size: 28px;
+    color: #002E33;
+    font-weight: 400;
+    margin: 15px 0 7px;
+}
+.people-card p{
+    font-size: 16px;
+    color: #1A3660;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.people-card .people-img{
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    position: relative;
+}
+.people-card .people-img img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+.people-card .people-img::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #1A3660;
+    opacity: 75%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.people-card .people-img a img{
+    width: 65px;
+    height: 55px;
+    background-size: 100% 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 100px;
+}
+
+.people-card:hover .people-img::before{
+    opacity: 50%;
+    backdrop-filter: blur(40px);    
+    mix-blend-mode: hard-light;
+}
+.people-card:hover .people-img a img{
+    opacity: 1;
+}
+.people-head{
+    width: 100%;
+    background-color: #E8E8EB;
+    height: 135px;
+}
+.people-details-wrapper{
+    display: flex;
+    margin-top: -100px;
+}
+.people-details-wrapper a img{
+    width: 50px;
+    min-width: 50px;
+    height: 50px;
+}
+.people-details-wrapper .people-img-2{
+    max-width: 260px;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    margin-left: 50px;
+}
+.people-details-wrapper .people-content{
+    margin-left: 50px;
+}
+.people-details-wrapper .people-content h3{
+    font-size: 32px;
+    color: #002E33;
+    font-weight: 400;
+}
+.people-details-wrapper .people-content h4{
+    font-size: 16px;
+    color: #1A3660;
+    font-weight: 600;
+    margin-bottom: 50px;
+}
+.people-details-wrapper .people-content h5{
+    font-size: 18px;
+    line-height: 27px;
+    color: #002E33;
+    font-weight: 400;
+}
+.people-details-wrapper .people-content p{
+    font-size: 16px;
+    color: #53585C;
+    font-weight: 400;
+    line-height: 22px;
+    margin-top: 20px;
+}
+.sub-text-title{
+    font-size: 32px;
+    line-height: 42px;
+    color: #002E33;
+    font-weight: 400;
+}
+.pagination{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background: #fff;
+    padding: 40px 40px 0;
+    margin-top: 40px;
+}
+.pagination .page-item:first-child .page-link,
+.pagination .page-item:last-child .page-link{
+    border-radius: 24px;
+}
+.pagination .page-item.active .page-link:focus,
+.pagination .page-item.active .page-link:hover,
+.pagination .page-item .page-link:focus,
+.pagination .page-item .page-link:hover{
+    outline: none;
+    box-shadow: none;
+    background-color: #1A3660 !important;
+    color: #fff;
+    border-color: #1A3660;
+}
+.pagination .page-item .page-link:hover svg path,
+.pagination .page-item .page-link:focus svg path{
+    stroke: #fff;
+    fill: #fff;
+}
+.pagination .page-item.active .page-link{
+    background-color: #1A3660;
+    border-color: #1A3660;
+}
+.pagination .page-link{
+    padding: .375rem .75rem;
+    width: 50px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 24px;
+    border: 1px solid #AFABAB;
+    font-size: 16px;
+    color: #53585C;
+}
+.press-card{
+    display: flex;
+    padding: 20px;
+    background-color: #fff;
+    margin-bottom: 40px;
+}
+.press-card .press-img img{
+    /* min-width: 270px; */
+    width: 270px;
+    height: 200px;
+    object-fit: cover;
+}
+.press-card .press-content{
+    width: calc(100% - 310px);
+    margin-left: 40px;
+}
+.press-card .press-content h2,
+.press-card .press-content .read-more{
+    font-size: 16px;
+    color: #1A3660;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.press-card .press-content .read-more{
+    text-decoration: underline;
+}
+.press-card .press-content h3{
+    font-size: 24px;
+    font-weight: 400;
+    color: #002E33;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+.press-card .press-content p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #53585C;
+    letter-spacing: 0;
+    margin: 10px 0 20px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: initial;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -moz-line-clamp: 3;
+    -ms-line-clamp: 3;
+    -o-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    -moz-box-orient: vertical;
+    -o-box-orient: vertical;
+    -ms-box-orient: vertical;
+    box-orient: vertical;
+}
+.fund-wrapper{
+    padding: 60px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(0px);
+    margin-bottom: 35px;
+}
+
+.fund-sub-text{
+    font-size: 20px;
+    color: #002E33;
+    font-weight: 400;
+}
+.fund-text{
+    font-size: 16px;
+    font-weight: 400;
+    color: #53585C;
+
+}
+.fund-slider .slick-slide{
+    height: 100px !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.fund-section{
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+}
+.fund-text h2{
+    font-size: 60px;
+    font-weight: 600;
+    color: #00377A;
+    font-weight: 600;
+}
+.fund-text h2 span{
+    color: #002E33;
+}
+.fund-text p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #53585C;
+}
+.contact-section{
+    margin-bottom: -50px;
+}
+.contact-address-section{
+    display: flex;
+}
+.contact-address-section .contact-item{
+    width: 50%;
+}
+.address-list{
+    list-style: none;
+    padding: 0 140px;
+    padding-top: 50px;
+}
+.address-list li{
+    display: flex;
+}
+.address-list li:not(:last-child){
+    margin-bottom: 45px;
+}
+.address-list li img{
+    width: 33px;
+    height: 32px;
+}
+.address-list .address-content{
+    margin-left: 10px;
+}
+.address-list .address-content h4{
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: #002E33;
+
+}
+.address-list .address-content p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #002E33;
+    letter-spacing: 0;
+}
+.news-main-wrapper{
+    margin-top: -18%;
+}
+.news-wrapper{
+    display: flex;
+}
+.news-wrapper .icon-prev{
+    width: 50px;
+    min-width: 50px;
+    height: 50px;
+}
+.news-wrapper .news-wrapper-content{
+    margin-left: 50px;
+}
+.news-head{
+    width: 100%;
+    height: 280px;
+    background-color: #E8E8EB;
+}
+.news-list{
+    padding: 0;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.news-social-list{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0;
+}
+.news-middle-wrapper{
+    display: flex;
+}
+.news-subtext{
+    font-size: 16px;
+    font-weight: 400;
+    color: #002E33;
+    letter-spacing: 0;
+}
+.news-title{
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: #002E33;
+    margin: 15px 0 20px;
+}
+
+.news-middle-wrapper .news-content {
+    padding:0 70px;
+}
+.news-middle-wrapper .news-content p{
+    font-size: 16px;
+    letter-spacing: 0;
+    font-weight: 400;
+    color: #53585C;
+    margin-bottom: 20px;
+}
+.news-social-list li{
+    width: 40px;
+    height: 40px;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #AFABAB;
+}
+.news-list li{
+    font-size: 14px;
+    color: #fff;
+    letter-spacing: 0;
+    text-align: center;
+    border-radius: 12px;
+    background-color: #595959;
+    padding: 5px 15px;
+}
+.news-banner-image{
+    width: 100%;
+    height: 480px;
+    margin: 40px auto;
+    object-fit: cover;
+
+}
